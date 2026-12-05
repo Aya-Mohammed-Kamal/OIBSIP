@@ -1,0 +1,14 @@
+# Unveiling the Android App Market (Google Play Store Analysis) — Task 4
+
+An exploratory and sentiment analysis of Google Play Store apps and user reviews covering data cleaning, category & rating trends, size vs. installs, pricing & estimated paid revenue, review sentiment distribution, interactive visualization, and developer recommendations.
+
+## Key Steps Completed
+1. **Data Loading & Cleaning:** Loaded the Play Store apps and user reviews datasets separately, removed duplicates and invalid rows, cleaned `Installs`, `Price`, and `Size` into numeric fields (`Size_MB`, `Installs_num`, `Price_num`), and handled missing values (`10,356` cleaned app rows, `37,432` cleaned review rows).
+2. **Category & Rating Analysis:** Inspected top categories by app count (`FAMILY`, `GAME`, `TOOLS` leading in volume), rating distribution (concentrated mostly around `4.0–4.7`), and average ratings across categories.
+3. **Size vs. Installs:** Plotted app size against installs (log scale) and computed correlation (`0.1689`), showing a weak linear relationship.
+4. **Pricing & Estimated Revenue:** Compared `Free` (`9,591`) vs. `Paid` (`765`) apps, examined paid price distribution, and estimated revenue (`Price * Installs`) across categories (`FAMILY` leading in estimated paid revenue).
+5. **Sentiment Analysis & Interactive Visual:** Analyzed review sentiment (`Positive`: `23,998`, `Negative`: `8,271`, `Neutral`: `5,163`), compared sentiment shares across top reviewed categories, built an interactive `Plotly` scatter chart, and summarized 3 data-driven insights for launching a new app.
+
+## Tech Stack
+- Python, `pandas`, `numpy`, `matplotlib`, `seaborn`, `plotly`
+- Jupyter Notebook / VS Code

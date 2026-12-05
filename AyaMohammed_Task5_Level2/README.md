@@ -12,3 +12,5 @@ An NLP analytics notebook implementing and evaluating frequency-based n-gram aut
 ## Tech Stack
 - Python, `pandas`, `numpy`, `nltk`, `matplotlib`, `seaborn`, `scikit-learn`
 - VS Code / Jupyter Notebook
+
+  **Dataset:** This project uses the **SNLI (Stanford Natural Language Inference)** dataset from Kaggle (`snli_1.0_train.csv`), excluded from the repository due to file size limits.
